@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LearnerzX - Learn practical skills, build projects and grow your future.">
+  <title>LearnerzX | Learn Skills. Build Your Future.</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #17243b;
+      background: #f7f9fc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #071a35;
+      color: white;
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 29px;
+      font-weight: bold;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: #e6b84b;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #e6b84b;
+    }
+
+    .hero {
+      padding: 100px 8%;
+      background: linear-gradient(120deg, #071a35, #153b68);
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: #e6b84b;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 30px;
+      color: #d9e3f1;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #e6b84b;
+      color: #071a35;
+      padding: 13px 27px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-size: 32px;
+      color: #102747;
+      margin-bottom: 10px;
+    }
+
+    .section-heading p {
+      color: #68758a;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .course-card {
+      background: white;
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid #e5eaf1;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px #10274712;
+    }
+
+    .course-card .symbol {
+      font-size: 30px;
+      margin-bottom: 14px;
+    }
+
+    .course-card h3 {
+      margin-bottom: 10px;
+      color: #102747;
+    }
+
+    .course-card p {
+      color: #68758a;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .course-card a {
+      color: #175ca5;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .levels {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .level {
+      background: #102747;
+      color: white;
+      padding: 27px;
+      border-radius: 10px;
+    }
+
+    .level h3 {
+      color: #e6b84b;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      background: #edf2f8;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 760px;
+      margin: auto;
+      color: #536178;
+    }
+
+    footer {
+      background: #071a35;
+      color: #cbd5e1;
+      padding: 30px 8%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: #e6b84b;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 75px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Learnerz<span>X</span></div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#levels">Learning Path</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Learn Skills.<br><span>Build Your Future.</span></h1>
+      <p>
+        Explore practical courses, develop real-world skills,
+        complete projects and take the next step in your learning journey.
+      </p>
+      <a href="#courses" class="btn">Explore Courses</a>
+    </section>
+
+    <section id="courses">
+      <div class="section-heading">
+        <h2>Explore Learning Paths</h2>
+        <p>Build knowledge through structured, practical learning.</p>
+      </div>
+
+      <div class="courses">
+        <div class="course-card">
+          <div class="symbol">📐</div>
+          <h3>Solid Edge</h3>
+          <p>Learn 3D modelling, assemblies and engineering design.</p>
+          <a href="courses/solid-edge/">Explore Course →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="symbol">💻</div>
+          <h3>Python</h3>
+          <p>Develop programming skills through practical exercises.</p>
+          <a href="#courses">Coming Soon</a>
+        </div>
+
+        <div class="course-card">
+          <div class="symbol">📊</div>
+          <h3>MATLAB</h3>
+          <p>Explore programming, numerical methods and applications.</p>
+          <a href="#courses">Coming Soon</a>
+        </div>
+
+        <div class="course-card">
+          <div class="symbol">⚙️</div>
+          <h3>ANSYS</h3>
+          <p>Discover engineering simulation and analysis.</p>
+          <a href="#courses">Coming Soon</a>
+        </div>
+
+        <div class="course-card">
+          <div class="symbol">🏗️</div>
+          <h3>AutoCAD</h3>
+          <p>Learn technical drafting and computer-aided design.</p>
+          <a href="#courses">Coming Soon</a>
+        </div>
+
+        <div class="course-card">
+          <div class="symbol">✈️</div>
+          <h3>CATIA</h3>
+          <p>Explore advanced product design and modelling.</p>
+          <a href="#courses">Coming Soon</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="levels">
+      <div class="section-heading">
+        <h2>A Structured Learning Experience</h2>
+        <p>Progress from the fundamentals to advanced practical work.</p>
+      </div>
+
+      <div class="levels">
+        <div class="level">
+          <h3>01. Beginner</h3>
+          <p>Understand the fundamentals and develop a strong foundation.</p>
+        </div>
+
+        <div class="level">
+          <h3>02. Intermediate</h3>
+          <p>Apply your knowledge through exercises and assignments.</p>
+        </div>
+
+        <div class="level">
+          <h3>03. Expert</h3>
+          <p>Work on advanced concepts and complete practical projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-heading">
+        <h2>About LearnerzX</h2>
+      </div>
+      <p>
+        LearnerzX is an online learning initiative focused on accessible
+        education, practical skill development and project-based learning.
+        Our goal is to help learners turn knowledge into real capabilities.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>LearnerzX</strong> — Learn Skills. Build Your Future.</p>
+    <p>© 2026 LearnerzX. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
